@@ -14,3 +14,9 @@ Section: A
 Submitted to: Ms Aqsa Illyas
 
 
+
+Contents
+Folder Topic Number of files
+MS-Word MS Word lab task 1
+MS-Excel MS Excel lab tasks 2
+Snap-Programming Snap! programming tasks 5
